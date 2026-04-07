@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>nx-starter</artifactId>
+        <groupId>com.yunqi.starter</groupId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>nx-starter-excel</artifactId>
+
+    <description>
+        nx-starter-excel Excel导入导出模块
+    </description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.yunqi.starter</groupId>
+            <artifactId>nx-starter-core</artifactId>
+        </dependency>
+
+        <!-- FastExcel -->
+        <dependency>
+            <groupId>cn.idev.excel</groupId>
+            <artifactId>fastexcel</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>

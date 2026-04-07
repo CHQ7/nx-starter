@@ -1,0 +1,2 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.yunqi.starter.idempotent.aspect.RepeatSubmitAspect

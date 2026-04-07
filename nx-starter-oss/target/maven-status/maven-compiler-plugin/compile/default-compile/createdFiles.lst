@@ -1,0 +1,13 @@
+com\yunqi\starter\oss\validator\FileValidator.class
+com\yunqi\starter\oss\utils\OssUtils.class
+com\yunqi\starter\oss\entity\UploadResult$UploadResultBuilder.class
+com\yunqi\starter\oss\core\S3OssClient.class
+com\yunqi\starter\oss\factory\OssFactory.class
+com\yunqi\starter\oss\validator\FileValidator$ValidationResult.class
+com\yunqi\starter\oss\properties\OssProperties.class
+com\yunqi\starter\oss\entity\MultipartUploadTask.class
+com\yunqi\starter\oss\entity\MultipartUploadTask$MultipartUploadTaskBuilder.class
+com\yunqi\starter\oss\config\ThumbnailConfig.class
+com\yunqi\starter\oss\core\OssClient.class
+com\yunqi\starter\oss\entity\UploadResult.class
+com\yunqi\starter\oss\config\OssAutoConfiguration.class

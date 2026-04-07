@@ -1,0 +1,10 @@
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\config\OssAutoConfiguration.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\config\ThumbnailConfig.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\core\OssClient.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\core\S3OssClient.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\entity\MultipartUploadTask.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\entity\UploadResult.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\factory\OssFactory.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\properties\OssProperties.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\utils\OssUtils.java
+E:\www\nx-starter\nx-starter-oss\src\main\java\com\yunqi\starter\oss\validator\FileValidator.java
