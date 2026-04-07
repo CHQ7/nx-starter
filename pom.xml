@@ -185,6 +185,7 @@
     </dependencyManagement>
 
     <modules>
+        <module>nx-starter-bom</module>
         <module>nx-starter-core</module>
         <module>nx-starter-web</module>
         <module>nx-starter-mybatis</module>

@@ -23,12 +23,6 @@ public class BaseEntity implements Serializable {
     private static final long serialVersionUID = 1L;
 
     /**
-     * 主键 ID（雪花算法）
-     */
-    @TableId(type = IdType.ASSIGN_ID)
-    private Long id;
-
-    /**
      * 搜索值（非持久化）
      */
     @JsonIgnore
