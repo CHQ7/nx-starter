@@ -1,5 +1,0 @@
-com\yunqi\starter\core\utils\SpringUtils.class
-com\yunqi\starter\core\domain\R.class
-com\yunqi\starter\core\utils\PasswordUtils.class
-com\yunqi\starter\core\constant\HttpStatus.class
-com\yunqi\starter\core\exception\ServiceException.class

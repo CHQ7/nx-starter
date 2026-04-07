@@ -1,5 +1,0 @@
-com\yunqi\starter\satoken\handler\SaTokenExceptionHandler.class
-com\yunqi\starter\satoken\util\LoginHelper.class
-com\yunqi\starter\satoken\handler\SaPermissionHandler.class
-com\yunqi\starter\satoken\config\SaTokenConfig.class
-com\yunqi\starter\satoken\domain\LoginUser.class
